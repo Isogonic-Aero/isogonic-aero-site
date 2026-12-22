@@ -70,7 +70,8 @@
 }
 
 /* Product logo in the scroll sequence: the reversed mark directly on the navy, no white plate. */
-.cinematic-brand img{width:214px;background:none;padding:0;border-radius:0}
-.enhanced .cinematic-brand img{width:176px}
+.cinematic-brand img{width:300px;background:none;padding:0;border-radius:0}
+.enhanced .cinematic-brand img{width:270px}
+.enhanced .cinematic-brand{margin-bottom:22px}
 .cinematic-brand{gap:20px}
-@media(max-width:680px){.cinematic-brand img{width:188px}}
+@media(max-width:680px){.cinematic-brand img{width:240px}}
