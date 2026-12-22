@@ -26,8 +26,26 @@
 
 /* Demo: one-column heading, a larger diagram, and the encoded text beside its meaning. */
 .product-head.product-head-single{grid-template-columns:1fr}
-.map-caption code{font-family:Plex,monospace;font-size:.74rem;letter-spacing:.03em;color:#aebdce;margin-top:3px}
-@media(min-width:1001px){.demo-body{min-height:500px}}
+.demo-body{min-height:0}
+.screen-view{background:#101d33;min-width:0;display:flex;flex-direction:column}
+.screen-view img{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#14233f}
+.screen-caption{margin:0;padding:13px 20px 14px;font-size:.9rem;line-height:1.5;color:#d2dce8;border-top:1px solid #ffffff24}
+.notice-type.info{color:#1f56a8}
+
+/* Real screenshots in the scroll sequence's tablet frame. */
+.tablet-display.tablet-shot{display:block;aspect-ratio:4/3;background:#14233f;border-radius:2.2% / 2.9%}
+.tablet-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.reading-views.reading-single{grid-template-columns:1fr;max-width:none}
+.reading-single .capture-frame{border-radius:clamp(8px,1.2vw,14px)}
+.reading-single .reading-note{margin-top:14px}
+
+/* App Store button and sales contact. */
+.store-button{display:inline-flex;align-items:center;margin-top:26px;padding:13px 22px;background:#f2f5f4;color:#14233f;font-weight:600;font-size:1rem;border-radius:3px;transition:background .2s}
+.store-button[hidden]{display:none}
+.store-button:hover{background:#fff}
+.product-sales{margin-top:22px;font-size:.98rem;color:#c6d4e4}
+.product-sales a{color:#f2f5f4;border-bottom:1px solid #ff6ba8;padding-bottom:2px}
+.product-sales a:hover{color:#ff9fc5}
 
 /* Closing statement and availability. */
 .product-editorial{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,6vw,90px);margin-top:72px;padding:44px 0 6px;border-top:1px solid #ffffff2b}
