@@ -66,3 +66,10 @@ h1,h2{font-weight:400;letter-spacing:-.045em}
 .enhanced .hero-tablet{width:min(94%,920px,calc(90svh * 1.25))}
 .enhanced .cinematic-card{background:radial-gradient(ellipse at 72% 43%,#263b57,#101e36 70%)}
 @media(min-width:681px) and (max-height:650px){.enhanced .cinematic-intro{top:3%}.enhanced .cinematic-intro h1{font-size:clamp(2rem,5vw,3.9rem)}.enhanced .cinematic-brand{margin-bottom:6px}.enhanced .cinematic-brand img{width:120px}.enhanced .cinematic-intro>p{font-size:.94rem}}
+
+/* Skip link: first tab stop on both pages, visible only when focused. */
+.skip-link{position:absolute;left:16px;top:-80px;z-index:100;background:#f2f5f4;color:#14233f;padding:11px 17px;font-size:.93rem;font-weight:600;border-radius:2px;transition:top .15s}
+.skip-link:focus{top:14px;outline:3px solid #ff6ba8;outline-offset:3px}
+#company:focus,#top:focus{outline:none}
+/* Focus ring on light backgrounds: the pink ring is under 3:1 there, so use the darker brand magenta. */
+.work-link:focus-visible,.demo-controls .notice:focus-visible{outline-color:#b3125e}

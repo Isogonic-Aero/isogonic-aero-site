@@ -1,6 +1,7 @@
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open')));
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});
 const motionAllowed=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 if('IntersectionObserver'in window&&motionAllowed){document.documentElement.classList.add('motion-ready');const ob=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}}),{threshold:.10});document.querySelectorAll('.reveal').forEach(el=>ob.observe(el))}
 if(motionAllowed){let scheduled=false;const wing=document.querySelector('.wing-panel'),progress=document.querySelector('.reading-progress');const scroll=()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;progress.style.transform='scaleX('+Math.min(1,y/Math.max(1,max))+')';const w=wing.getBoundingClientRect();if(w.top<innerHeight&&w.bottom>0)wing.style.setProperty('--wing-offset',Math.max(-32,Math.min(32,(innerHeight/2-(w.top+w.height/2))*.08))+'px')})};addEventListener('scroll',scroll,{passive:true});scroll();}

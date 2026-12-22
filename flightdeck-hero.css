@@ -1,35 +1,48 @@
-/* One scroll-driven, reversible move toward the flight deck. */
-.masthead{position:absolute;top:0;left:0;right:0;background:linear-gradient(180deg,#081321b8,#08132144);border-bottom:1px solid #ffffff26}
-.flightdeck-journey{position:relative;height:100svh;background:#101e36;color:#f2f5f4}
-.flightdeck-stage{position:relative;height:100svh;min-height:440px;overflow:hidden;isolation:isolate;display:flex;align-items:center;background:#101e36}
+/* Homepage hero: one scroll-driven, reversible move toward the flight deck.
+   Default (no script, or reduced motion) is a static image one screen tall.
+   flightdeck-hero.js adds .is-scrubbing and drives the two stills. */
+.masthead{position:absolute;top:0;left:0;right:0;z-index:5;background:linear-gradient(180deg,#081321b8,#08132144);border-bottom:1px solid #ffffff26}
+.flightdeck-journey{position:relative;height:100vh;height:100svh;min-height:440px;background:#101e36;color:#f2f5f4}
+.flightdeck-stage{position:relative;height:100vh;height:100svh;min-height:440px;overflow:hidden;isolation:isolate;display:flex;align-items:center;background:#101e36}
 .flightdeck-scene,.flightdeck-grade,.flightdeck-handoff{position:absolute;inset:0;pointer-events:none}
 .flightdeck-scene{overflow:hidden;z-index:-3}
-.flightdeck-camera{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 49%;transform-origin:60% 45%;transform:translateX(var(--camera-pan,0%)) scale(var(--camera,1));filter:saturate(.86);will-change:transform}
-.flightdeck-grade{z-index:-2;background:linear-gradient(90deg,rgba(8,18,34,var(--shade,.78)) 0%,rgba(8,18,34,calc(var(--shade,.78)*.64)) 38%,transparent 79%),linear-gradient(0deg,#071321b8,transparent 25%,transparent 70%,#08132155)}
+.flightdeck-camera,.flightdeck-arrival{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 49%;filter:saturate(.86)}
+.flightdeck-arrival{opacity:0;filter:saturate(.86) brightness(.9)}
+.is-scrubbing .flightdeck-camera,.is-scrubbing .flightdeck-arrival{transform-origin:0 0;will-change:transform,opacity;backface-visibility:hidden}
+.flightdeck-grade{z-index:-2;background:linear-gradient(rgba(6,14,27,var(--dip,0)),rgba(6,14,27,var(--dip,0))),linear-gradient(90deg,rgba(8,18,34,calc(.8*var(--shade,1))) 0%,rgba(8,18,34,calc(.52*var(--shade,1))) 38%,transparent 79%),linear-gradient(0deg,#071321b8,transparent 25%,transparent 70%,#08132155)}
 .flightdeck-copy{position:relative;z-index:1;transform:translateY(var(--copy-y,0px));opacity:var(--copy-opacity,1);padding-top:62px;pointer-events:none}
 .flightdeck-copy h1{font-weight:400;font-size:clamp(3.9rem,7.2vw,7.6rem);line-height:.99;letter-spacing:-.058em;color:#f7f8f8;text-shadow:0 3px 30px #09132170;margin:0 0 24px}
 .flightdeck-copy h1 em{font-style:normal;font-weight:600}
 .flightdeck-copy p{font-size:clamp(1.08rem,1.55vw,1.28rem);max-width:445px;line-height:1.65;color:#e0e8ee;text-shadow:0 2px 12px #071321be}
 .flightdeck-cue{position:absolute;bottom:30px;left:0;right:0;display:flex;justify-content:flex-end;z-index:3;opacity:var(--cue,1)}
 .flightdeck-cue .scroll-indicator{color:white}
-.flightdeck-handoff{z-index:2;background:linear-gradient(0deg,#101e36,transparent);opacity:var(--handoff,0)}
-.flightdeck-journey.is-scrubbing{height:calc(100svh + min(100svh,850px))}
+.flightdeck-cue:focus-within{opacity:1!important}
+.flightdeck-cue a:focus-visible{pointer-events:auto}
+.flightdeck-handoff{z-index:2;background:linear-gradient(0deg,#101e36,transparent 70%);opacity:var(--handoff,0)}
+
+/* Scroll length: the headline hold, the move, a short hold on the panel, then release. */
+.flightdeck-journey.is-scrubbing{height:calc(100vh + min(115vh,980px));height:calc(100svh + min(115svh,980px))}
 .is-scrubbing .flightdeck-stage{position:sticky;top:0}
+
 @media(max-width:950px){.flightdeck-copy h1{font-size:clamp(3.6rem,8.8vw,6.5rem)}}
 @media(max-width:680px){
-  .flightdeck-camera{object-position:61% 45%;transform-origin:50% 43%}
+  .flightdeck-camera{object-position:61% 45%}
+  .flightdeck-arrival{object-position:50% 45%}
   .flightdeck-stage{align-items:flex-end}
-  .flightdeck-grade{background:linear-gradient(0deg,rgba(8,18,34,var(--shade,.92)),rgba(8,18,34,calc(var(--shade,.92)*.65)) 38%,transparent 76%),linear-gradient(180deg,#08132175,transparent 30%)}
+  .flightdeck-grade{background:linear-gradient(rgba(6,14,27,var(--dip,0)),rgba(6,14,27,var(--dip,0))),linear-gradient(0deg,rgba(8,18,34,calc(.92*var(--shade,1))),rgba(8,18,34,calc(.6*var(--shade,1))) 38%,transparent 76%),linear-gradient(180deg,#08132175,transparent 30%)}
   .flightdeck-copy{padding-top:0;padding-bottom:106px}
   .flightdeck-copy h1{font-size:clamp(3rem,11.8vw,5.2rem);margin-bottom:14px}
   .flightdeck-copy p{font-size:1.03rem;max-width:340px}
   .flightdeck-cue{bottom:20px}
-  .flightdeck-journey.is-scrubbing{height:calc(100svh + min(65svh,520px))}
+  .flightdeck-journey.is-scrubbing{height:calc(100vh + min(90vh,680px));height:calc(100svh + min(90svh,680px))}
 }
-@media(max-height:480px){.flightdeck-stage{min-height:0}.flightdeck-copy{padding-top:65px}.flightdeck-copy h1{font-size:clamp(2.1rem,7.5vh,3rem);margin-bottom:10px}.flightdeck-copy p{font-size:.95rem;line-height:1.4}.flightdeck-cue{bottom:12px}}
-@media(prefers-reduced-motion:reduce){.flightdeck-journey.is-scrubbing{height:100svh}.is-scrubbing .flightdeck-stage{position:relative}.flightdeck-camera{transform:none;will-change:auto}.flightdeck-copy{transform:none;opacity:1}.flightdeck-cue .scroll-indicator span:after{animation:none}}
-
-.flightdeck-arrival{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 49%;opacity:var(--arrival-opacity,0);transform:scale(var(--arrival-scale,1));transform-origin:50% 46%;filter:saturate(.86) brightness(.88);will-change:opacity,transform}
-.flightdeck-cue:focus-within{opacity:1!important}
-.flightdeck-cue a:focus-visible{pointer-events:auto}
-@media(prefers-reduced-motion:reduce){.flightdeck-arrival{display:none}}
+@media(max-height:480px){.flightdeck-journey,.flightdeck-stage{min-height:0}.flightdeck-copy{padding-top:65px}.flightdeck-copy h1{font-size:clamp(2.1rem,7.5vh,3rem);margin-bottom:10px}.flightdeck-copy p{font-size:.95rem;line-height:1.4}.flightdeck-cue{bottom:12px}}
+@media(prefers-reduced-motion:reduce){
+  .flightdeck-journey.is-scrubbing{height:100vh;height:100svh}
+  .is-scrubbing .flightdeck-stage{position:relative}
+  .flightdeck-camera{transform:none!important;will-change:auto}
+  .flightdeck-arrival{display:none}
+  .flightdeck-copy{transform:none;opacity:1}
+  .flightdeck-cue{opacity:1}
+  .flightdeck-cue .scroll-indicator span:after{animation:none}
+}
