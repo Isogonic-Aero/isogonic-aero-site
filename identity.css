@@ -75,3 +75,7 @@ h1,h2{font-weight:400;letter-spacing:-.045em}
 .work-link:focus-visible,.demo-controls .notice:focus-visible{outline-color:#b3125e}
 /* Footer links stay on one line at tablet widths. */
 .foot-main nav a,.footer nav a{white-space:nowrap}
+/* Product page footer: the copyright line stays on one line at tablet widths. */
+.footer-inner p{white-space:nowrap}
+@media(max-width:700px){.footer-inner{flex-direction:column;align-items:start;gap:16px}}
+@media(min-width:701px) and (max-width:900px){.footer-inner{gap:18px}.footer nav{gap:16px}.footer img{width:132px}}
