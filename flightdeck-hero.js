@@ -51,7 +51,7 @@
   };
 
   const render = (p) => {
-    const z = Math.exp(logTotal * smooth(.09, .86, p));          // constant-feeling forward speed
+    const z = Math.exp(logTotal * smooth(.09, .82, p));          // constant-feeling forward speed
     const u = clamp((z - 1) / (RATIO - 1));
     const at = { x: markE.x + (markA.x - markE.x) * u, y: markE.y + (markA.y - markE.y) * u };
     const a = Math.max(1, z / RATIO);
@@ -68,6 +68,9 @@
     set('--copy-opacity', (1 - smooth(.11, .30, p)).toFixed(3));
     set('--copy-y', (-30 * smooth(.11, .34, p)).toFixed(2) + 'px');
     set('--cue', (1 - smooth(.03, .14, p)).toFixed(3));
+    // Closing line over the panel, once the second still has settled.
+    set('--arrival-copy', smooth(.74, .87, p).toFixed(3));
+    set('--arrival-copy-y', (16 * (1 - smooth(.74, .90, p))).toFixed(2) + 'px');
     set('--handoff', (.45 * smooth(.90, 1, p)).toFixed(3));
     if (cue) cue.style.pointerEvents = p > .12 ? 'none' : '';
   };

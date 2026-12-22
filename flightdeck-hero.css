@@ -20,6 +20,14 @@
 .flightdeck-cue a:focus-visible{pointer-events:auto}
 .flightdeck-handoff{z-index:2;background:linear-gradient(0deg,#101e36,transparent 70%);opacity:var(--handoff,0)}
 
+/* Closing line on the panel view. Only part of the scroll-driven version. */
+.flightdeck-arrival-shade,.flightdeck-arrival-copy{display:none}
+.is-scrubbing .flightdeck-arrival-shade{display:block;position:absolute;inset:0;z-index:2;pointer-events:none;opacity:var(--arrival-copy,0);background:linear-gradient(0deg,rgba(7,16,30,.93),rgba(7,16,30,.74) 26%,rgba(7,16,30,.3) 46%,transparent 62%)}
+.is-scrubbing .flightdeck-arrival-copy{display:block;position:absolute;left:0;right:0;margin:auto;bottom:clamp(54px,10vh,112px);z-index:3;pointer-events:none;opacity:var(--arrival-copy,0);transform:translateY(var(--arrival-copy-y,16px))}
+.arrival-line{font-size:clamp(2.3rem,4.3vw,4.4rem);line-height:1.02;letter-spacing:-.045em;font-weight:400;color:#f7f8f8;text-shadow:0 2px 24px #071321c4}
+.arrival-line em{font-style:normal;font-weight:600}
+.arrival-sub{margin-top:16px;max-width:430px;font-size:clamp(1.02rem,1.35vw,1.16rem);line-height:1.6;color:#e0e8ee;text-shadow:0 2px 12px #071321be}
+
 /* Scroll length: the headline hold, the move, a short hold on the panel, then release. */
 .flightdeck-journey.is-scrubbing{height:calc(100vh + min(115vh,980px));height:calc(100svh + min(115svh,980px))}
 .is-scrubbing .flightdeck-stage{position:sticky;top:0}
@@ -34,6 +42,8 @@
   .flightdeck-copy h1{font-size:clamp(3rem,11.8vw,5.2rem);margin-bottom:14px}
   .flightdeck-copy p{font-size:1.03rem;max-width:340px}
   .flightdeck-cue{bottom:20px}
+  .is-scrubbing .flightdeck-arrival-copy{bottom:44px}
+  .arrival-sub{margin-top:11px;font-size:1rem;max-width:330px}
   .flightdeck-journey.is-scrubbing{height:calc(100vh + min(90vh,680px));height:calc(100svh + min(90svh,680px))}
 }
 @media(max-height:480px){.flightdeck-journey,.flightdeck-stage{min-height:0}.flightdeck-copy{padding-top:65px}.flightdeck-copy h1{font-size:clamp(2.1rem,7.5vh,3rem);margin-bottom:10px}.flightdeck-copy p{font-size:.95rem;line-height:1.4}.flightdeck-cue{bottom:12px}}
@@ -41,7 +51,7 @@
   .flightdeck-journey.is-scrubbing{height:100vh;height:100svh}
   .is-scrubbing .flightdeck-stage{position:relative}
   .flightdeck-camera{transform:none!important;will-change:auto}
-  .flightdeck-arrival{display:none}
+  .flightdeck-arrival,.flightdeck-arrival-shade,.flightdeck-arrival-copy{display:none!important}
   .flightdeck-copy{transform:none;opacity:1}
   .flightdeck-cue{opacity:1}
   .flightdeck-cue .scroll-indicator span:after{animation:none}
