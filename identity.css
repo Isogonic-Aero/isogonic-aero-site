@@ -79,8 +79,3 @@ h1,h2{font-weight:400;letter-spacing:-.045em}
 .footer-inner p{white-space:nowrap}
 @media(max-width:700px){.footer-inner{flex-direction:column;align-items:start;gap:16px}}
 @media(min-width:701px) and (max-width:900px){.footer-inner{gap:18px}.footer nav{gap:16px}.footer img{width:132px}}
-
-/* Trademark symbol beside VisualNotam, in text and beside the logo. */
-.tm{font-size:.58em;line-height:0;vertical-align:super;font-weight:400;letter-spacing:0;margin-left:.08em}
-.brand-mark{display:inline-flex;align-items:flex-start;gap:5px}
-.brand-mark .tm{font-size:.95rem;line-height:1;vertical-align:baseline;color:#f2f5f4;margin:0}
