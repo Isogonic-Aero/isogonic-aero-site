@@ -1,0 +1,15 @@
+/* Isogonic Aero web typography. Logos and actual product captures are unchanged. */
+@font-face{font-family:'IBM Plex Sans';src:url('assets/IBMPlexSans-Regular.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Sans';src:url('assets/IBMPlexSans-Bold.woff') format('woff');font-style:normal;font-weight:600 900;font-display:swap}
+body{font-family:'IBM Plex Sans',Arial,sans-serif;line-height:1.65}
+h1,h2{font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:400;letter-spacing:-.035em;line-height:1.08}
+h3{font-weight:600;letter-spacing:-.015em}
+.hero h1{letter-spacing:-.04em;line-height:1.04}
+.hero h1 em{font-weight:400}
+.hero-intro p,.hero .intro{font-size:1.15rem;line-height:1.55}
+.hero-copy h1{font-size:clamp(3.35rem,6.5vw,6.8rem)}
+@media(max-width:680px){.hero-copy h1{font-size:clamp(3rem,12vw,4.7rem)}.hero-intro p,.hero .intro{font-size:1.05rem}}
+.product-textlink{margin-top:25px;font-size:.98rem;font-weight:600}
+.product-textlink a{color:#b3125e;border-bottom:1px solid #b3125e;padding-bottom:3px}
+.product-textlink a:hover{color:#14233f;border-color:#14233f}
+.nav .menu{border:0;padding:7px 0}

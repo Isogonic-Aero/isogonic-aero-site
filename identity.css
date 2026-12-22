@@ -1,0 +1,68 @@
+/* Isogonic editorial identity — abstract contour art, not operational data. */
+:root{--contour:#9bb4cd;--ink:#101e36}
+/* Custom letter rhythm and hierarchy using the already licensed Plex family. */
+h1,h2{font-weight:400;letter-spacing:-.045em}
+.motion-hero .hero-copy h1{font-size:clamp(3.6rem,7.1vw,7.7rem);letter-spacing:-.058em;line-height:.96}
+.motion-hero .hero-copy h1 em{color:#f2f5f4;font-weight:600}
+.motion-hero .overline{letter-spacing:.10em;color:#b8c9db;font-size:.69rem}
+.orbit-visual{width:min(100%,680px);animation:globeIn .65s ease both}
+.orbit-visual canvas{cursor:default}
+.orbit-caption{font-size:.7rem;color:#c3d0dd}
+.orbit-background:after{opacity:.45}
+.company .two-text{display:block;max-width:760px}.company .two-text p{margin:0 0 14px;font-size:1.13rem}
+.company{padding-block:76px}.approach{padding-block:70px}
+.approach-head{margin-bottom:26px}
+.approach-notes{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;row-gap:0;border-top:1px solid #ffffff48}
+.approach-notes>div{display:grid;grid-template-columns:180px 1fr;align-items:start;gap:24px;padding:22px 0;border-bottom:1px solid #ffffff37;grid-column:1/-1}
+.approach-notes h3{font-weight:600;line-height:1.3}.approach-notes p{color:#cbd6e4;max-width:700px}
+.wing-panel{margin-bottom:29px}
+.origin{background:#f2f5f4;padding:85px 0;position:relative;overflow:hidden}
+.origin .shell{position:relative;z-index:1}
+.origin-intro{display:grid;grid-template-columns:1fr .75fr;gap:65px;margin:22px 0 46px;align-items:end}
+.origin-intro h2{font-size:clamp(3.1rem,6.5vw,6.1rem);line-height:.99;margin:0}
+.origin-intro p{max-width:450px;font-size:1.11rem;line-height:1.6}
+.origin-timeline{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;border-top:1px solid #b9c6cc}
+.origin-timeline article{display:grid;grid-template-columns:105px 1fr;gap:20px;border-bottom:1px solid #b9c6cc;padding:25px 0 27px}
+.origin-timeline time{font:1.08rem Plex,monospace;color:#b3125e}
+.origin-timeline h3{font-size:1.3rem}.origin-timeline p{margin:.55em 0 0;font-size:.98rem}
+.origin blockquote{font-weight:400;font-size:clamp(1.6rem,3.4vw,3.1rem);line-height:1.18;margin-top:34px;padding-left:20px;letter-spacing:-.035em}
+.origin:after,.cinematic-grid:after{content:'';position:absolute;pointer-events:none;width:630px;height:630px;right:-150px;top:-150px;opacity:.22;background:repeating-radial-gradient(ellipse at 40% 52%,transparent 0 22px,#728aa9 23px 24px,transparent 25px 42px);border-radius:50%;transform:rotate(-21deg) scaleX(1.4);mask-image:radial-gradient(ellipse,#000,transparent 68%)}
+.products-heading{margin:20px 0 24px}.products-heading h2{font-size:clamp(2.4rem,4.5vw,4.5rem)}
+.motion-ready .reveal,.motion-ready .principles.reveal article{opacity:1;transform:translateY(9px);transition:transform .34s ease}
+.motion-ready .reveal.visible,.motion-ready .principles.visible article{transform:none}
+.headline-line>span,.cinematic-line{animation-duration:.57s}
+.hero-purpose,.cinematic-intro>p{animation-duration:.55s}
+.reading-progress{height:2px}
+.cinematic-track.enhanced{height:calc(100svh + 940px)}
+.enhanced .cinematic-intro{top:5.5%}
+.enhanced .cinematic-intro h1{font-size:clamp(2.65rem,5.5vw,5.7rem);margin-bottom:10px}
+.cinematic-brand{margin-bottom:15px}
+.enhanced .cinematic-intro>p{margin-top:0}
+.enhanced .hero-tablet{width:min(94%,960px)}
+.enhanced .cinematic-card{border-color:transparent;background:#101e36;box-shadow:none}
+.enhanced .card-cover{background:radial-gradient(ellipse at 50% 48%,#263d56,#101e36 75%)}
+.tablet-display{grid-template-columns:32% 68%}
+.tablet-list{padding:6%;font-size:clamp(7px,1.55cqw,13px)}
+.tablet-list>img{width:90%;margin-bottom:7%}
+.tablet-airport{flex-direction:column;align-items:flex-start;gap:3px}
+.tablet-warning{font-size:.61em;white-space:normal;line-height:1.25}
+.tablet-notice{padding:7% 0;gap:3%}
+.tablet-notice b{font-size:.76em;overflow-wrap:anywhere}
+.tablet-map{position:relative;background:#b8d4e5;overflow:hidden}
+.tablet-map img{height:100%;width:100%;object-fit:cover;object-position:center 51%}
+.tablet-mapbar,.tablet-map-note{position:absolute;left:0;right:0;z-index:1;font: .8em/1.3 Plex,monospace;padding:2.1% 3%;color:#14233f;background:#f2f1e9}
+.tablet-mapbar{top:0;font-weight:600;display:flex;justify-content:space-between;gap:7px}
+.tablet-mapbar span{font-weight:400;font-size:.77em}
+.tablet-map-note{bottom:0;font-size:.55em;padding:1% 2%}
+.tablet-concept{font-size:.62em}
+.raw-notice{font-family:Plex,monospace;font-size:.77rem!important}
+.product-editorial{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:35px 0 8px;color:#f2f5f4;align-items:start}
+.product-editorial h3{font-size:clamp(1.3rem,2.2vw,2.1rem);font-weight:400;line-height:1.2}.product-editorial p{font-size:.98rem;color:#c6d4e4}
+.nav nav a{font-weight:400}.nav .logo img{width:188px}
+@media(max-width:950px){.motion-hero .hero-copy h1{font-size:clamp(2.7rem,6.8vw,5.3rem)}.origin-timeline article{grid-template-columns:82px 1fr;gap:12px}.origin-timeline{gap:0 27px}}
+@media(max-width:680px){.motion-hero .hero-copy h1{font-size:clamp(3rem,12vw,4.7rem)}.origin{padding:48px 0}.origin-intro{grid-template-columns:1fr;gap:12px;margin-bottom:24px}.origin-intro h2{font-size:3.1rem}.origin-timeline{grid-template-columns:1fr}.origin-timeline article{grid-template-columns:76px 1fr;gap:12px;padding:18px 0}.origin-timeline time{font-size:.86rem}.approach-notes>div{grid-template-columns:1fr;gap:6px;padding:18px 0}.product-editorial{grid-template-columns:1fr;gap:10px}.tablet-mapbar,.tablet-map-note{font-size:6px}.nav .logo img{width:155px}.tablet-list{padding:5%;font-size:clamp(5.5px,1.75cqw,9px)}.tablet-warning{margin-top:2%}.tablet-concept{display:none}}
+@media(prefers-reduced-motion:reduce){.motion-ready .reveal,.motion-ready .principles.reveal article{transform:none;transition:none}.orbit-visual{animation:none!important}}
+/* Size to the viewport so tablet edges and attribution stay in frame during reveal. */
+.enhanced .hero-tablet{width:min(94%,920px,calc(90svh * 1.25))}
+.enhanced .cinematic-card{background:radial-gradient(ellipse at 72% 43%,#263b57,#101e36 70%)}
+@media(min-width:681px) and (max-height:650px){.enhanced .cinematic-intro{top:3%}.enhanced .cinematic-intro h1{font-size:clamp(2rem,5vw,3.9rem)}.enhanced .cinematic-brand{margin-bottom:6px}.enhanced .cinematic-brand img{width:120px}.enhanced .cinematic-intro>p{font-size:.94rem}}

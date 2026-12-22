@@ -1,0 +1,22 @@
+/* A company-level editorial treatment; no product marketing or numbered process. */
+.approach-editorial{background:#101e36;position:relative;overflow:hidden;padding:clamp(64px,7vw,112px) 0 clamp(60px,7vw,105px);isolation:isolate}
+.approach-editorial:before{content:"";position:absolute;width:810px;height:810px;right:-280px;top:-280px;z-index:-1;pointer-events:none;opacity:.18;transform:rotate(-27deg) scaleX(1.45);border-radius:50%;background:repeating-radial-gradient(ellipse at 44% 55%,transparent 0 28px,#7795b4 29px 30px,transparent 31px 53px);mask-image:radial-gradient(ellipse,#000,transparent 70%)}
+.approach-editorial .approach-head{grid-template-columns:minmax(0,1.2fr) minmax(250px,.72fr);gap:44px;align-items:end;margin:27px 0 43px}
+.approach-editorial .approach-head h2{font-size:clamp(3rem,6.2vw,6.7rem);line-height:.99;letter-spacing:-.05em}
+.approach-editorial .approach-head p{color:#d5e0eb;font-size:1.07rem;line-height:1.75;max-width:490px}
+.approach-editorial .wing-panel{height:clamp(330px,36vw,500px);margin:0 0 52px;border:1px solid #a5b8cb29}
+.approach-editorial .wing-image{background-image:url('assets/hero.webp');background-position:65% 53%;inset:-9%;filter:brightness(.84) saturate(.87)}
+.approach-editorial .wing-scrim{background:linear-gradient(90deg,#081325db 0%,#0c1c31a8 35%,transparent 80%),linear-gradient(0deg,#08132580,transparent 55%)}
+.approach-editorial .wing-copy{left:clamp(20px,4.5vw,64px);bottom:clamp(30px,6vw,76px);max-width:640px}
+.approach-editorial .wing-copy p{font-size:clamp(1.9rem,4vw,4.1rem);line-height:1.08;letter-spacing:-.04em;max-width:610px}
+.approach-editorial .wing-copy em{font-style:normal;color:#ff8cbb}
+.approach-principles{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(32px,6vw,86px);border-top:1px solid #aabfd253;position:relative}
+.approach-lead{padding:34px 0 0;border-top:3px solid #ff6ba8;margin-top:-2px}
+.approach-lead h3{font-size:clamp(2.35rem,4.35vw,4.5rem);font-weight:400;line-height:1.04;letter-spacing:-.045em;color:#f2f5f4;margin-bottom:22px}
+.approach-lead p{max-width:510px;font-size:1.08rem;line-height:1.8;color:#c6d4e4}
+.approach-secondary article{padding:32px 0 30px;border-bottom:1px solid #aabfd23d}
+.approach-secondary article:last-child{border-bottom:0;padding-bottom:0}
+.approach-secondary h3{font-size:1.48rem;font-weight:600;letter-spacing:-.025em;color:#f2f5f4;margin-bottom:10px}
+.approach-secondary p{color:#c6d4e4;font-size:1rem;line-height:1.75;max-width:520px}
+@media(max-width:950px){.approach-editorial .approach-head{gap:27px}.approach-editorial .wing-panel{margin-bottom:37px}.approach-lead{padding-top:27px}.approach-secondary article{padding:27px 0 23px}}
+@media(max-width:680px){.approach-editorial{padding:48px 0 54px}.approach-editorial .approach-head{grid-template-columns:1fr;gap:15px;margin:21px 0 27px}.approach-editorial .approach-head h2{font-size:clamp(2.85rem,10.5vw,4.2rem)}.approach-editorial .approach-head p{font-size:1rem}.approach-editorial .wing-panel{height:310px;margin-bottom:28px}.approach-editorial .wing-image{background-position:71% center}.approach-editorial .wing-copy{max-width:90%;bottom:25px;left:18px}.approach-editorial .wing-copy p{font-size:clamp(1.8rem,6vw,2.7rem)}.approach-principles{grid-template-columns:1fr;gap:23px}.approach-lead{padding-top:23px}.approach-lead h3{font-size:2.8rem;margin-bottom:15px}.approach-lead p{font-size:1rem}.approach-secondary article{padding:20px 0;border-top:1px solid #aabfd23d;border-bottom:0}.approach-secondary article:last-child{padding-bottom:0}}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14233F"><meta name="description" content="Isogonic Aero develops focused aviation technology built around the way pilots work."><title>VisualNotam | Isogonic Aero</title><link rel="icon" href="assets/isogonic-symbol.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="cinematic.css"><link rel="stylesheet" href="identity.css"></head>
+<body>
+<header class="nav"><a class="logo" href="index.html" aria-label="Isogonic Aero home"><img src="assets/horizontal_reversed.svg" alt="Isogonic Aero"></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">Menu <span>☰</span></button><nav aria-label="Main navigation"><a href="index.html#company">Company</a><a href="index.html#approach">Our approach</a><a href="index.html#products">Products</a></nav></header>
+<main id="top">
+<section class="cinematic-track" aria-label="VisualNotam product showcase">
+  <div class="cinematic-stage">
+    <div class="cinematic-grid" aria-hidden="true"></div>
+    <div class="cinematic-intro">
+      <div class="cinematic-brand"><img src="assets/visualnotam.svg" alt="VisualNotam"><span>A product by Isogonic Aero</span></div>
+      <h1><span class="cinematic-line">See the notice.</span><span class="cinematic-line accent">See where it applies.</span></h1>
+      <p>Airport NOTAMs in spatial context. Designed for the way pilots brief.</p>
+    </div>
+    <div class="cinematic-card">
+      <div class="card-light" aria-hidden="true"></div>
+      <div class="card-cover">
+        <figure class="hero-tablet" aria-label="Illustrative iPad split-view mockup with an actual VisualNotam beta capture">
+          <div class="tablet-rim"><i class="tablet-camera" aria-hidden="true"></i><div class="tablet-display">
+            <div class="tablet-list"><img src="assets/visualnotam.svg" alt="VisualNotam"><div class="tablet-airport"><strong>KSFO</strong><span>Sample notices</span></div><div class="tablet-warning">SAMPLE DATA · NOT FOR FLIGHT PLANNING</div>
+              <div class="tablet-notice"><span class="tablet-status">×</span><div><b>RWY 01L/19R CLSD</b><small>Runway closure</small></div></div>
+              <div class="tablet-notice"><span class="tablet-status">×</span><div><b>TWY S CLSD</b><small>Taxiway closure</small></div></div>
+              <div class="tablet-notice"><span class="tablet-status amber">▨</span><div><b>TWY F PART CLSD</b><small>Taxiway restriction</small></div></div>
+              <div class="tablet-notice"><span class="tablet-status magenta">⊘</span><div><b>PAPI 28L U/S</b><small>Navigation aid</small></div></div><span class="tablet-concept">Illustrative iPad split view</span>
+            </div><div class="tablet-map"><div class="tablet-mapbar">KSFO <span>2D · SAMPLE NOTICES</span></div><img src="assets/visualnotam-2d.webp" alt="Cropped VisualNotam KSFO beta screenshot showing sample notices plotted on the airport map"><div class="tablet-map-note">Sample data · © OpenStreetMap contributors · FAA 26 Nov · Tilezen</div></div>
+          </div></div>
+          <figcaption>Illustrative iPad split view · Actual beta map capture</figcaption>
+        </figure>
+      </div>
+      <div class="cinematic-detail">
+        <div class="product-narrative">
+          <p class="product-kicker">VisualNotam</p>
+          <h2>From the map<br>to the flight deck.</h2>
+          <p>Switch between plan and perspective views as you build a picture of the airfield.</p>
+          <p class="beta-label">Coming to the App Store for iPad and iPhone.<br>Currently in beta testing.</p>
+          <a href="#products" class="cinematic-link">Try the NOTAM example</a>
+        </div>
+        <div class="cinematic-devices">
+          <figure class="device device-secondary"><div class="device-shell"><div class="device-screen"><img src="assets/visualnotam-3d.webp" alt="Actual VisualNotam beta screenshot showing the perspective airport view, sample NOTAMs at KSFO"></div><i class="device-glare" aria-hidden="true"></i></div><figcaption>Perspective view · 3D</figcaption></figure>
+          <figure class="device device-primary"><div class="device-shell"><div class="device-screen"><img src="assets/visualnotam-2d.webp" alt="Actual VisualNotam beta screenshot showing an airport plan view, sample NOTAMs at KSFO"></div><i class="device-glare" aria-hidden="true"></i></div><figcaption>Plan view · 2D</figcaption></figure>
+        </div>
+        <div class="capture-note">Actual beta captures / KSFO / Sample notices, not for flight planning</div>
+      </div>
+    </div>
+    <a href="#products" class="cinematic-skip">Skip to the interactive example</a>
+    <div class="cinematic-scroll" aria-hidden="true"><span></span>Scroll to explore</div>
+  </div>
+</section>
+<section id="products" class="product"><div class="wrap product-head"><div><div class="section-tag">HOW IT WORKS</div><img class="vnlogo" src="assets/visualnotam.svg" alt="VisualNotam"><h2>From text to location.</h2><p>Select a sample notice. Compare the encoded text with its depicted location on the illustrative airfield.</p></div><div class="product-note"><span class="status"><i></i> In beta testing</span><p>Coming to the App Store for iPad and iPhone. Use alongside your established preflight workflow.</p></div></div>
+<div class="wrap"><div class="demo"><div class="demo-head"><div class="demo-brand"><img src="assets/visualnotam-icon.png" alt=""><span>VisualNotam <small>Interactive product example</small></span></div><span class="sample">SAMPLE DATA</span></div><div class="demo-body"><div class="demo-controls"><div class="airport"><span class="mono">DEMO AIRFIELD</span><h3>Airport overview</h3><p>Choose a notice to see its depicted location.</p></div><button class="notice active" data-notice="0"><span class="notice-type closed">● CLOSED</span><strong>Runway 09/27</strong><span class="raw-notice">RWY 09/27 CLSD</span></button><button class="notice" data-notice="1"><span class="notice-type restricted">● RESTRICTED</span><strong>Taxiway B</strong><span class="raw-notice">TWY B RESTRICTED</span></button><button class="notice" data-notice="2"><span class="notice-type info">● INFORMATION</span><strong>Signage</strong><span class="raw-notice">TWY A SIGN MISSING</span></button></div><div class="map"><canvas id="diagram" aria-label="Illustrative airport diagram showing selected closure or restriction" role="img"></canvas><span class="maplabel mono">NOT FOR NAVIGATION</span><div class="map-caption" aria-live="polite"><span id="caption-type">CLOSED</span><strong id="caption-text">Runway 09/27 closure</strong></div></div></div><div class="demo-foot"><span>Interactive example</span><span>Example data · Not a live NOTAM feed</span></div></div>
+<div class="product-editorial"><h3>A clearer picture, not a replacement for your briefing.</h3><p>VisualNotam is intended as a situational awareness aid. Always use official NOTAM sources and established preflight procedures.</p></div></div></section>
+</main><footer class="footer"><div class="wrap footer-inner"><a href="index.html"><img src="assets/horizontal_reversed.svg" alt="Isogonic Aero"></a><p>© 2026 Isogonic Aero. All rights reserved.</p><nav><a href="index.html#company">Company</a><a href="index.html#approach">Our approach</a><a href="index.html#products">Products</a></nav></div><div class="wrap disclaimer">VisualNotam is a situational awareness aid and does not replace official preflight planning or approved NOTAM sources.</div></footer><script src="script.js"></script><script src="cinematic.js"></script></body></html>
