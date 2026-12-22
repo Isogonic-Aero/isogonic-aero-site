@@ -73,3 +73,5 @@ h1,h2{font-weight:400;letter-spacing:-.045em}
 #company:focus,#top:focus{outline:none}
 /* Focus ring on light backgrounds: the pink ring is under 3:1 there, so use the darker brand magenta. */
 .work-link:focus-visible,.demo-controls .notice:focus-visible{outline-color:#b3125e}
+/* Footer links stay on one line at tablet widths. */
+.foot-main nav a,.footer nav a{white-space:nowrap}
